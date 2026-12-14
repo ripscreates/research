@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="Planned Research4Humans Speech Lab section and links to the SpeechBench demonstration.">
+  <title>Research4Humans — Speech Lab draft</title>
+  <style>
+    :root { color-scheme: light; --ink:#171716; --paper:#faf9f5; --white:#fffdf7; --line:rgba(23,23,22,.17); --lemon:#ffe772; --coral:#ff9d8a; --mint:#b8dfbd; --blue:#9edcf7; --pine:#16473d; --sans:Arial,Helvetica,sans-serif; --mono:"Courier New",monospace; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-width:320px; color:var(--ink); background:var(--paper); background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px); background-size:48px 48px; font-family:var(--sans); }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid var(--pine); outline-offset:3px; }
+    .shell { width:min(1040px,calc(100% - 2rem)); margin:0 auto; }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:2rem 0 1rem; border-bottom:1px solid var(--ink); }
+    .brand { text-decoration:none; font-weight:800; font-size:1.05rem; letter-spacing:-.04em; }
+    .toplink { font: .66rem var(--mono); text-transform:uppercase; text-underline-offset:.25em; }
+    main { padding:clamp(3rem,8vw,6rem) 0; }
+    .eyebrow { font: .68rem var(--mono); text-transform:uppercase; letter-spacing:.06em; }
+    .eyebrow::before { display:inline-block; width:.55rem; height:.55rem; margin-right:.55rem; border-radius:50%; background:var(--coral); content:""; }
+    h1 { max-width:11ch; margin:.9rem 0 1rem; font-size:clamp(3.2rem,8vw,6.5rem); line-height:.88; letter-spacing:-.08em; }
+    .lede { max-width:44rem; font-size:clamp(1.05rem,2vw,1.25rem); line-height:1.5; }
+    .pill { display:inline-block; margin-top:.4rem; padding:.45rem .6rem; border:1px solid var(--ink); background:var(--lemon); font: .64rem var(--mono); text-transform:uppercase; letter-spacing:.04em; }
+    .section-title { margin:3.5rem 0 1rem; font: .67rem var(--mono); text-transform:uppercase; letter-spacing:.05em; }
+    .cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .card { min-height:13rem; padding:1.25rem; border:1px solid var(--ink); background:var(--white); }
+    .card--active { background:var(--blue); box-shadow:.45rem .45rem 0 var(--pine); }
+    .mini { font: .62rem var(--mono); text-transform:uppercase; letter-spacing:.05em; }
+    h2 { margin:2rem 0 .7rem; font-size:clamp(1.5rem,3.5vw,2.2rem); line-height:.95; letter-spacing:-.06em; }
+    .card p { max-width:38rem; font-size:.9rem; line-height:1.5; }
+    .link { display:inline-flex; align-items:center; gap:.45rem; margin-top:.65rem; padding:.7rem .85rem; border:1px solid var(--ink); background:var(--lemon); font: .64rem var(--mono); text-decoration:none; text-transform:uppercase; letter-spacing:.04em; }
+    .link:hover { background:var(--coral); }
+    .placeholder { margin-top:1rem; padding:.9rem; border:1px dashed var(--ink); background:#fffdf799; font-size:.82rem; line-height:1.5; }
+    .boundary { margin-top:2rem; padding:1.1rem 1.2rem; background:var(--pine); color:var(--white); font-size:.86rem; line-height:1.55; }
+    footer { padding:1rem 0 2rem; border-top:1px solid var(--ink); font-size:.72rem; line-height:1.5; }
+    @media(max-width:680px) { .top { align-items:flex-start; flex-direction:column; } .cards { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="/research/">Rips Creates <span aria-hidden="true">/</span> Research4Humans</a>
+    <a class="toplink" href="/research/">← Personal portfolio front door</a>
+  </header>
+  <main class="shell">
+    <p class="eyebrow">Research4Humans · Speech Lab</p>
+    <h1>Listen closer.</h1>
+    <p class="lede">A planned section for speech-and-audio demos, small experiments, and learning resources. This page is an architecture placeholder—not a finished lab.</p>
+    <span class="pill">Planned section · placeholder</span>
+
+    <p class="section-title">Demo shelf</p>
+    <section class="cards" aria-label="Speech Lab content draft">
+      <article class="card card--active">
+        <span class="mini">Interactive demonstration · prototype</span>
+        <h2>SpeechBench</h2>
+        <p>“What did the recognizer hear?” summarizes fixed pilot results and teaches the word-error-rate scoring rule with a synthetic toy example.</p>
+        <a class="link" href="/research/speechbench/">Open SpeechBench demo <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card">
+        <span class="mini">Future build · placeholder</span>
+        <h2>Mini demos</h2>
+        <p>Possible home for small, self-contained speech and audio experiments. Demo ideas, scope, and evaluation plans are not built yet.</p>
+        <div class="placeholder"><strong>Not built:</strong> no additional demos or live experiment content are included here.</div>
+      </article>
+      <article class="card">
+        <span class="mini">Future build · placeholder</span>
+        <h2>Learning resources</h2>
+        <p>Planned explainers and practical notes for exploring speech recognition, audio conditions, and evaluation metrics.</p>
+        <div class="placeholder"><strong>Not built:</strong> resource topics and materials remain to be drafted.</div>
+      </article>
+      <article class="card">
+        <span class="mini">Future build · placeholder</span>
+        <h2>Methods and lab notes</h2>
+        <p>A future place for transparent methods, reproducibility notes, and links to appropriate project records.</p>
+        <div class="placeholder"><strong>Not built:</strong> no research materials or participant-facing activities are hosted here.</div>
+      </article>
+    </section>
+
+    <p class="boundary"><strong>Evidence and data boundary:</strong> this placeholder contains no dataset audio, clip identifiers, reference transcripts, model transcripts, or per-clip results. The linked SpeechBench demonstration shows aggregate pilot summaries and a synthetic scoring example. Additional demos, research activities, and learning resources are not yet built.</p>
+  </main>
+  <footer class="shell">Research4Humans · Speech Lab placeholder · linked from the personal portfolio front door</footer>
+</body>
+</html>
