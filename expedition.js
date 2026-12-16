@@ -30,7 +30,7 @@
     "NOW",
     "Signals between us",
     "2025 → now / research in progress",
-    "In Psychology, Media & Technology at Fielding University: building a careful research practice around mediated communication, expression, and listener inference."
+    "As a PhD student at Fielding Graduate University, I’m studying how listeners interpret expression across different media."
   ],
   [
     "FUTURE",
@@ -55,7 +55,7 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const shortScreen = window.matchMedia('(max-height: 600px)');
   const motionToggle = document.querySelector('#journey-motion');
-  let still = reduceMotion.matches, progress = 0, active = -1, frame = 0, previousZone = -1;
+  let still = true, progress = 0, active = -1, frame = 0, previousZone = -1;
   const lengths = routes.map(path => path.getTotalLength());
   explored.forEach((path, i) => { path.style.strokeDasharray = String(lengths[i]); path.style.strokeDashoffset = String(lengths[i]); });
   document.documentElement.classList.add('journey-enhanced');
@@ -146,7 +146,7 @@
       window.scrollTo({top:Math.max(0,top + (still ? 0 : progress * (section.offsetHeight-stage.offsetHeight))),behavior:'instant'});
     }
   });
-  reduceMotion.addEventListener('change', () => { still = reduceMotion.matches; applyMotionPreference(); schedule(); });
+  reduceMotion.addEventListener('change', () => { if (reduceMotion.matches) still = true; applyMotionPreference(); schedule(); });
   shortScreen.addEventListener('change', schedule);
   window.addEventListener('scroll', schedule, {passive:true});
   window.addEventListener('resize', schedule, {passive:true});
