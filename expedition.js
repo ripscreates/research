@@ -30,7 +30,7 @@
     "NOW",
     "Signals between us",
     "2025 → now / research in progress",
-    "In Psychology, Media & Technology at Fielding University: building a careful research practice around mediated communication, expression, and listener inference."
+    "As a PhD student at Fielding Graduate University, I’m studying how listeners interpret expression across different media."
   ],
   [
     "FUTURE",
